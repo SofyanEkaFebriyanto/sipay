@@ -182,13 +182,13 @@ Sekolah
 
 <div class="menu">
 
-<a href="#">
+<a href="/admin/dashboard">
 <i class="fa-solid fa-table-cells-large"></i>
 Dashboard
 </a>
 
 
-<a href="#">
+<a href="/pembayaran">
 <i class="fa-regular fa-clipboard"></i>
 Pembayaran
 </a>
@@ -200,19 +200,19 @@ Data Siswa
 </a>
 
 
-<a href="#">
+<a href="/kelas">
 <i class="fa-solid fa-school"></i>
 Data Kelas
 </a>
 
 
-<a href="#">
+<a href="/spp">
 <i class="fa-regular fa-credit-card"></i>
 Data SPP
 </a>
 
 
-<a href="#">
+<a href="/user">
 <i class="fa-regular fa-user"></i>
 Data Petugas
 </a>
@@ -222,7 +222,7 @@ Data Petugas
 
 <div class="logout">
 
-<a href="#" class="menu active">
+<a href="/logout" class="menu active">
 
 <i class="fa-solid fa-right-from-bracket"></i>
 

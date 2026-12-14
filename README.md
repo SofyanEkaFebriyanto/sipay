@@ -95,3 +95,15 @@ Setelah berhasil melakukan seeder, gunakan akun berikut untuk mencoba aplikasi:
 
 ---
 Dikembangkan dengan ❤️ oleh Tim **SYNTRA**
+
+## Contributing
+
+Contributions are welcome — please read [CONTRIBUTING.md](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md). Questions and ideas: [GitHub Discussions](https://github.com/SofyanEkaFebriyanto/sipay/discussions).
+
+## Security
+
+Please report vulnerabilities privately — see [SECURITY.md](SECURITY.md).
+
+## License
+
+MIT — see [LICENSE](LICENSE).
